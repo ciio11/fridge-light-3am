@@ -29,8 +29,7 @@ node main.ts
 
 This checks the line against the brief's limits (a single line,
 1-160 characters; this one is 140) and writes it as UTF-8 to
-`/output/entry.txt`, the file the judges read. `main.py` is the same
-program in Python, kept beside it.
+`/output/entry.txt`, the file the judges read.
 
 ## License
 
